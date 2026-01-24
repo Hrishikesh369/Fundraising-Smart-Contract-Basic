@@ -2,7 +2,7 @@
 
 A basic Fundraising solidity smart contract built on Foundry development framework.
 
-## Summary
+## Overview
 
 This Fundraising smart contract allows anyone to send funds and is able to track donors and their contributions, This contract accepts ether donations but
 ensure a minimum USD value for each contribution regardless of ETH price fluctuations, This is made possible by integrating this contract with external price feed through a Chainlink oracle to get reliable USD/ETH price data on-chain, Access control implementation makes sure only authorized parties can withdraw funds.
